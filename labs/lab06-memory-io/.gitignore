@@ -1,0 +1,22 @@
+# Compiled programs
+buffering
+fd_observer
+file_copy
+file_offset
+heap_growth
+invalid_memory
+memory_layout
+memory_maps
+open_file
+page_size
+read_file
+standard_fds
+streams
+write_file
+
+# Traces and generated files
+*.strace
+*.txt
+*.bin
+core
+core.*

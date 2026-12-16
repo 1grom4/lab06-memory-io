@@ -1,1 +1,0 @@
-This message goes to stdout
